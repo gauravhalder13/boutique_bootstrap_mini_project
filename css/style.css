@@ -1,0 +1,47 @@
+/* universal */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* comman class */
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 15px;
+    width: 100%;
+}
+section img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+img{
+    max-width: 100%;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+    line-height: 1.5;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none !important;
+}
+.logo{
+    display: block;
+    width: 110px;
+}
+/* banner */
+.banner{
+    background: url("../image/sunil-jain-DkGs6dsnj_M-unsplash.jpg") no-repeat;
+    height: 700px;
+    background-size: cover;
+}
+.about-img{
+    width: 0%;
+}
+.video{
+    text-align: center;
+}
